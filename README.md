@@ -1,2 +1,22 @@
-# my_first_project
-This is just like i am learning how to use the github
+
+# My First Project
+
+## About
+This is my first GitHub project.
+
+## Features
+- Simple website
+- Responsive design
+- Easy to use
+
+## Technologies
+- HTML
+- CSS
+- JavaScript
+
+## Installation
+1. Download the project.
+2. Open index.html in your browser.
+
+## Author
+Your Name
